@@ -16,10 +16,15 @@ Discone Antenna
 SDRplay RSP1B
    ↓ USB
 Raspberry Pi 5
+<<<<<<< HEAD
    ├── Example 1: SDRconnect Server
    ├── Example 2: OpenWebRX+
    ├── Example 3: Custom IQ Streamer
    ├── Example 4: SDR Recorder
+=======
+   ├── Example 1
+   ├── Example 2
+>>>>>>> 8a4d72b (Begining)
    └── Web Switchboard
           ↑
    Laptop / Phone / Desktop
@@ -33,6 +38,7 @@ These are example SDR backends that the switchboard can control.
 
 ---
 
+<<<<<<< HEAD
 ### Example 1: SDRconnect Server
 
 SDRconnect Server lets the Raspberry Pi control the SDRplay RSP1B and stream/control it from another device running SDRconnect Client.
@@ -65,6 +71,8 @@ Use this when you want unattended recording, logging, or later signal analysis.
 
 ---
 
+=======
+>>>>>>> 8a4d72b (Begining)
 ## Important Rule
 
 Only one SDR-owning backend should run at a time.
