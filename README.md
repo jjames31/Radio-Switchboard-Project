@@ -89,7 +89,6 @@ Use this when you want unattended recording, logging, or later signal analysis.
 ---
 
 =======
->>>>>>> 8a4d72b (Begining)
 ## Important Rule
 
 Only one SDR-owning backend should run at a time.
@@ -97,8 +96,6 @@ Only one SDR-owning backend should run at a time.
 Good:
 =======
 Valid example:
->>>>>>> 8aec2a9 (6-22-2026)
-
 ```text
 Backend 1 running
 Backend 2 stopped
